@@ -1,0 +1,25 @@
+{
+  "total_queries": 1440,
+  "seed_query_counts": {
+    "7": 600,
+    "19": 600,
+    "42": 240
+  },
+  "rag_accuracy": 0.9861111111111112,
+  "graph_accuracy": 1.0,
+  "canm_accuracy": 1.0,
+  "oracle_accuracy": 1.0,
+  "per_seed_rag_mean": 0.9855555555555555,
+  "per_seed_rag_sd": 0.006938886664887101,
+  "per_seed_canm_mean": 1.0,
+  "per_seed_canm_sd": 0.0,
+  "mean_exact_triple_accuracy": 0.9997666666666666,
+  "mean_anchor_link_accuracy": 1.0,
+  "mean_query_relation_accuracy": 1.0,
+  "mean_rag_latency_ms_per_query": 3.2932311099999523,
+  "mean_graph_latency_ms_per_query": 0.2196314497220758,
+  "mean_canm_latency_ms_per_query": 1.753313358888388,
+  "memory_slots": 10000,
+  "memory_key_bytes": 42880000,
+  "dual_model_params": 206304
+}

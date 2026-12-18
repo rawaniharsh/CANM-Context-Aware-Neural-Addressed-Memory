@@ -1,0 +1,10 @@
+steps_including_scalar,method,n_queries,accuracy,correct
+2,TFIDF_RAG,499,0.9819639278557114,490
+2,Extracted_Graph,499,1.0,499
+2,CANM_v2,499,1.0,499
+3,TFIDF_RAG,474,0.9873417721518988,468
+3,Extracted_Graph,474,1.0,474
+3,CANM_v2,474,1.0,474
+4,TFIDF_RAG,467,0.9892933618843683,462
+4,Extracted_Graph,467,1.0,467
+4,CANM_v2,467,1.0,467

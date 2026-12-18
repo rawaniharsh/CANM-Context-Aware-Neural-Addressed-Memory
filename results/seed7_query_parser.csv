@@ -1,0 +1,17 @@
+phrase,gold_relation,pred_relation,correct
+who is its line manager,reports_to,reports_to,True
+who does this entity answer to,reports_to,reports_to,True
+find the manager listed for it,reports_to,reports_to,True
+which supervisor receives its escalations,reports_to,reports_to,True
+who has this under their remit,owns,owns,True
+who has accountability for this,owns,owns,True
+which entity is in charge of it,owns,owns,True
+who holds responsibility for it,owns,owns,True
+what site is it stationed in,based_at,based_at,True
+where is its operational base,based_at,based_at,True
+which location is recorded for it,based_at,based_at,True
+what is the site associated with it,based_at,based_at,True
+what amount applies per annum,annual_value,annual_value,True
+return the exact yearly exposure amount,annual_value,annual_value,True
+what is the value over a year,annual_value,annual_value,True
+give the annual figure in dollars,annual_value,annual_value,True

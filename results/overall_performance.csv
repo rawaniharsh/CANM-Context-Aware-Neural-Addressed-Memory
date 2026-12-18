@@ -1,0 +1,4 @@
+method,n_queries,accuracy,correct,incorrect
+TFIDF_RAG,1440,0.9861111111111112,1420,20
+Extracted_Graph,1440,1.0,1440,0
+CANM_v2,1440,1.0,1440,0
