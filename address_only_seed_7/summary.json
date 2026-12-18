@@ -1,0 +1,64 @@
+{
+  "seed": 7,
+  "n_entities": 2500,
+  "n_facts": 10000,
+  "dim": 48,
+  "address_epochs": 10,
+  "path_supervision_epochs": 0,
+  "address_training_seconds": 16.26199864199998,
+  "address_loss_first": 1.100281961564906,
+  "address_loss_last": 0.0024302137433551254,
+  "hard_metrics": [
+    {
+      "depth": 2,
+      "n": 300,
+      "exact_accuracy": 1.0,
+      "hop_accuracy": 1.0,
+      "mean_final_nll": 0.0,
+      "mean_latency_ms": 0.07000254687383745
+    },
+    {
+      "depth": 3,
+      "n": 300,
+      "exact_accuracy": 1.0,
+      "hop_accuracy": 1.0,
+      "mean_final_nll": 0.0,
+      "mean_latency_ms": 0.1086903906255543
+    },
+    {
+      "depth": 4,
+      "n": 300,
+      "exact_accuracy": 1.0,
+      "hop_accuracy": 1.0,
+      "mean_final_nll": 0.0,
+      "mean_latency_ms": 0.1505655781244286
+    }
+  ],
+  "soft_metrics": [
+    {
+      "depth": 2,
+      "n": 300,
+      "exact_accuracy": 1.0,
+      "hop_accuracy": 1.0,
+      "mean_final_nll": 0.029933623000979424,
+      "mean_latency_ms": 0.0618895468740277
+    },
+    {
+      "depth": 3,
+      "n": 300,
+      "exact_accuracy": 1.0,
+      "hop_accuracy": 1.0,
+      "mean_final_nll": 0.029721890023599068,
+      "mean_latency_ms": 0.09321081250135421
+    },
+    {
+      "depth": 4,
+      "n": 300,
+      "exact_accuracy": 1.0,
+      "hop_accuracy": 1.0,
+      "mean_final_nll": 0.029481171934554976,
+      "mean_latency_ms": 0.13883554687410538
+    }
+  ],
+  "note": "Address-only ablation. It trains every one-hop subject/relation pair; a shared learned address function is repeatedly applied along unseen path depths."
+}

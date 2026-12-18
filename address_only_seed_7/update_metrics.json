@@ -1,0 +1,48 @@
+{
+  "missing_detection_auc": 1.0,
+  "missing_recall_at_1pct_fpr": 1.0,
+  "end_to_end_deletion_abstention_recall": 1.0,
+  "end_to_end_present_false_abstain_rate": 0.0416666679084301,
+  "missing_recall_at_5pct_fpr": 1.0,
+  "present_score_mean": 0.9844618439674377,
+  "missing_score_mean": 0.5380145311355591,
+  "similarity_threshold_1pct_fpr": 0.9713428020477295,
+  "deleted_slots_tested": 40,
+  "update_write_seconds": 0.0006959730001199205,
+  "targeted_changed_path_metrics": [
+    {
+      "metric": "post_update_exact_accuracy",
+      "value": 1.0
+    },
+    {
+      "metric": "post_update_exact_accuracy_depth_2",
+      "value": 1.0
+    },
+    {
+      "metric": "post_update_exact_accuracy_depth_3",
+      "value": 1.0
+    },
+    {
+      "metric": "post_update_exact_accuracy_depth_4",
+      "value": 1.0
+    }
+  ],
+  "random_post_update_metrics": [
+    {
+      "metric": "post_update_exact_accuracy",
+      "value": 1.0
+    },
+    {
+      "metric": "post_update_exact_accuracy_depth_2",
+      "value": 1.0
+    },
+    {
+      "metric": "post_update_exact_accuracy_depth_3",
+      "value": 1.0
+    },
+    {
+      "metric": "post_update_exact_accuracy_depth_4",
+      "value": 1.0
+    }
+  ]
+}
